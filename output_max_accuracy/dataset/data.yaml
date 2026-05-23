@@ -1,0 +1,6 @@
+path: c:\Users\DELL\Desktop\Major-Project\AgriScan\output_max_accuracy\dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names: ['lesion']
